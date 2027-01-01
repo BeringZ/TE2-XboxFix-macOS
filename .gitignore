@@ -1,0 +1,7 @@
+private/
+bin/
+*.dll
+*.dylib
+*.log
+.DS_Store
+__pycache__/

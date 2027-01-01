@@ -1,0 +1,7 @@
+{
+  "buttons": {"A":0,"B":1,"X":3,"Y":4,"Left Shoulder":6,"Right Shoulder":7,"View":10,"Menu":11,"Left Stick Button":13,"Right Stick Button":14},
+  "right_y_center":null,
+  "right_y_deadzone":0.2,
+  "swap_triggers":false,
+  "diagnostics":false
+}
